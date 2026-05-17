@@ -1,0 +1,228 @@
+/* Reusable CSS stylesheet for the main structure of each page */
+/* This stylesheet will be referenced on each page */
+
+/* --- General --- */
+
+body {
+    /* Remove gap between page and window edge */
+    margin: 0;
+    /* Set font to Arial */
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+main {
+    /* Create gap on both sides to ensure the content does not touch the edge of the window */
+    width: 90vw;
+    margin: auto;
+    /* Set a minimum height to stop the footer from floating up if there is not enough content on the page */
+    min-height: 950px;
+}
+
+/* Set default values for each text tag */
+
+h1 {
+    font-size: 5rem;
+}
+
+h2 {
+    font-size: 4rem;
+}
+
+h3 {
+    font-size: 3rem;
+}
+
+/* Center headings */
+h1,
+h2,
+h3 {
+    text-align: center;
+    /* Allow for headings to break words to fit */
+    word-break: break-word;
+}
+
+p {
+    font-size: 1.5rem;
+}
+
+/* Define success/error message styles */
+
+.error,
+.success {
+    font-size: 1.5rem;
+    text-align: center;
+}
+
+.error {
+    color: red;
+}
+
+.success {
+    color: green;
+}
+
+/* --- Header --- */
+
+header {
+    background-color: var(--mainColour);
+    /* Set a minimum height so that the header content can extend the header if necessary */
+    min-height: 125px;
+    margin-bottom: 75px;
+    padding: 0 15px;
+    display: grid;
+    /* Make navigation link column slightly bigger as it will be the longest element */
+    grid-template-columns: 1fr 2fr 1fr;
+    /* Center each container vertically */
+    align-items: center;
+}
+
+/* Set every image on the header to slightly less that the header height */
+header img {
+    height: 100px;
+}
+
+/* Containers */
+
+.links-container {
+    /* Center the links */
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    /* Wrap links if the header width is very small */
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* Navigation links styling */
+.links-container a {
+    font-size: 2rem;
+    color: black;
+    /* Animation length */
+    transition: 0.2s ease;
+    /* Padding to allow for links to more easily be hovered when the animation plays */
+    padding: 15px 5px;
+}
+
+/* Navigation links move up slightly when hovered over */
+.links-container a:hover {
+    transform: translateY(-10px);
+}
+
+.management-container {
+    /* Display icons side-by-side */
+    display: flex;
+    flex-direction: row;
+    /* Align icons to the right, add gap between icons */
+    justify-content: flex-end;
+    gap: 20px;
+    /* Wrap icons if header width is very small, wrap in reverse order so that the dropdown does not cover the access icon */
+    flex-wrap: wrap-reverse;
+}
+
+/* Dropdown */
+
+.dropdown {
+    position: relative;
+}
+
+.dropdown-img {
+    display: block;
+}
+
+.dropdown-content {
+    position: absolute;
+    /* Inititally hide the dropdown content */
+    display: none;
+    /* Ensure links stretch across the width of the dropdown icon */
+    width: 100%;
+}
+
+/* Style dropdown links */
+.dropdown-content a {
+    background-color: #f1f1f1;
+    padding: 15px 5px;
+    color: black;
+    text-decoration: none;
+    /* Ensure links appear on top of each other instead of side by side */
+    display: block;
+}
+
+/* Change dropdown link colour when hovered over */
+.dropdown-content a:hover {
+    background-color: lightgrey;
+}
+
+/* Show dropdown content when the dropdown is hovered over */
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+/* --- Footer --- */
+
+footer {
+    background-color: var(--mainColour);
+    min-height: 250px;
+
+    /* Display links side-by-side in the center */
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+}
+
+/* Footer link styling */
+footer ul li a {
+    color: black;
+    font-size: 2rem;
+    text-decoration: none;
+}
+
+/* Footer links are underlined when hovered over */
+footer ul li a:hover {
+    text-decoration: underline;
+}
+
+/* Accessibility */
+
+/* Apply zoom to elements */
+h1,
+h2,
+h3,
+p,
+label,
+input,
+select,
+button,
+table,
+header,
+footer {
+    zoom: var(--pageZoom);
+}
+
+/* Set header/footer links to yellow */
+.links-container a,
+footer ul li a {
+    color: var(--darkThemeYellow);
+}
+
+/* Give forms / containers a yellow border */
+form,
+.product,
+.management,
+.order-form {
+    border: 1px solid var(--darkThemeYellow);
+}
+
+/* Dashboard tables have a yellow border */
+td,
+th {
+    outline: 1px solid var(--darkThemeYellow);
+}
+
+/* Apply style to select/button tags to prevent zoom issues on Firefox */
+select,
+button {
+    font-size: unset;
+}

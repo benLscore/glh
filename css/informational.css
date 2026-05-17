@@ -1,0 +1,30 @@
+/* Stylesheet to be used for every informational page (our producers, buying locally, privacy policy) */
+
+/* Center image */
+.image-container {
+    display: flex;
+    justify-content: center;
+}
+
+/* Image will not go below 100% width */
+.deco-image {
+    max-height: 500px;
+    max-width: 100%;
+}
+
+/* Shorten h2 margin */
+h2 {
+    margin: 20px 0;
+}
+
+p {
+    /* Center text */
+    text-align: center;
+    margin: 30px auto;
+    /* Limit text width for better readability */
+    max-width: 1800px;
+}
+
+footer {
+    margin-top: 50px;
+}

@@ -1,0 +1,35 @@
+/* Stylesheet for form pages, e.g. registration, login */
+
+form {
+    background-color: var(--mainColour);
+    max-width: 600px;
+    padding: 15px;
+    margin: auto;
+}
+
+/* Define font sizes */
+
+label {
+    font-size: 1.5rem;
+}
+
+input {
+    font-size: 1rem;
+}
+
+/* Center button */
+
+.button-container {
+    display: flex;
+    justify-content: center;
+}
+
+/* Accessibility disclaimer */
+
+.disclaimer {
+    background-color: var(--mainColour);
+    max-width: 500px;
+    margin: 50px auto;
+    padding: 10px;
+    text-align: center;
+}

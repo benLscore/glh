@@ -1,0 +1,66 @@
+/* Stylesheet for the home page */
+
+/* Align headings to the left of the container */
+h1 {
+    text-align: left;
+}
+
+.whoweare-section .text-container h2 {
+    text-align: left;
+}
+
+p {
+    font-size: 2rem;
+}
+
+/* Set hero and whoweare sections as grids with two columns */
+.hero-section,
+.whoweare-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin-bottom: 100px;
+    gap: 30px;
+}
+
+/* Center images inside container */
+.image-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Set image height */
+
+.image-container img {
+    width: 80%;
+}
+
+.ourproducts-section {
+    text-align: center;
+    /* Limit container width to make the paragraph easier to read */
+    max-width: 1200px;
+    margin: 0 auto 100px;
+}
+
+@media (max-width:767px) {
+
+    /* Change sections to flex and apply wrap */
+    .hero-section,
+    .whoweare-section {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .image-container img {
+        width: 100%;
+    }
+
+    /* Center text */
+    .text-container,
+    h1,
+    h2 {
+        text-align: center !important;
+        /* Ensure that text does not go beyond the screen */
+        word-break: break-word;
+    }
+}

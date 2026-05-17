@@ -1,0 +1,105 @@
+/* Stylesheet for the shop page */
+
+/* Stop entire page from having yellow border in dark theme */
+form {
+    border: none;
+}
+
+/* --- Product Information --- */
+
+/* Search box */
+.search-box {
+    width: fit-content;
+    margin: 0 auto 50px;
+}
+
+.products {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 50px;
+}
+
+.product {
+    background-color: var(--mainColour);
+    width: 400px;
+    padding: 15px;
+    /* Center all items */
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+/* Quantity input */
+.product input {
+    /* Set max width to avoid input stretching beyond container on higher font sizes */
+    max-width: 90%;
+    margin: auto;
+    font-size: 1rem;
+}
+
+/* Product text */
+
+.product h2 {
+    font-size: 2.5rem;
+}
+
+.product p {
+    margin: 10px 0;
+}
+
+/* --- Order Form --- */
+
+.orderform-section {
+    margin: 100px 0;
+}
+
+.order-form {
+    background-color: var(--mainColour);
+    width: 600px;
+    padding: 15px;
+    margin: auto;
+}
+
+label {
+    font-size: 1.5rem;
+}
+
+input {
+    font-size: 1rem;
+}
+
+/* --- Summary --- */
+
+#summary {
+    margin-bottom: 50px;
+}
+
+#summary table {
+    width: 500px;
+    margin: auto;
+    border-collapse: collapse;
+    font-size: 1.5rem;
+    border: 1px solid black;
+}
+
+#summary td {
+    padding: 15px;
+    border-bottom: 1px solid black;
+}
+
+.price {
+    text-align: right;
+}
+
+/* Container for displaying total price and submit button */
+
+.total {
+    margin: auto;
+    text-align: center;
+}
+
+.total p {
+    font-size: 2rem;
+}

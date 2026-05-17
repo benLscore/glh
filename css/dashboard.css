@@ -1,0 +1,49 @@
+/* Stylesheet for the customer and producer dashboard */
+
+/* Center all paragraphs */
+p {
+    text-align: center;
+}
+
+/* Table */
+
+.order {
+    border-collapse: collapse;
+    margin: 50px auto 0;
+    width: 100%;
+    max-width: 1200px;
+    text-align: center;
+    font-size: 1.2rem;
+}
+
+.order td,
+.order th {
+    border: 1px solid black;
+    width: 100px;
+    padding: 10px;
+}
+
+/* Account Management */
+
+.management {
+    text-align: center;
+    background-color: var(--mainColour);
+    max-width: 500px;
+    margin: 50px auto;
+    padding: 40px 0;
+    font-size: 1.2rem;
+}
+
+/* Admin panel table */
+
+.admin-table {
+    margin: auto;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+.admin-table td,
+.admin-table th {
+    border: 1px solid black;
+    padding: 10px;
+}
